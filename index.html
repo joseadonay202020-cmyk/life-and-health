@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tartaletas saludables</title>
+    <meta name="description" content="Tartaletas deliciosas">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <div class="logo" aria-hidden="true">🍓</div>
+            <div>
+                <h1 class="title">life and health</h1>
+                <p class="subtitle">AL comer saludable no dejas de comer rico</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#galeria">>Fotos</a>
+            <a href="#video">Video</a>
+            <a href="#instagram" aria-label="Instagram">Instagram</a>
+            <a href="#ayuda">Centro de ayuda</a>
+            <a href="#comentarios">Comentarios</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="Cambiar tema">🌙</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Tartaletas liquisimas</h2>
+                <p>Frescas, artesanales y perfectas para tus eventos. Haz tu pedido hoy.</p>
+                <div class="cta">
+                    <a class="btn primary" href="https://wa.me/69834562" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+                    <a class="btn secondary" href="#galeria">Ver galería</a>
+                </div>
+            </div>
+            <div class="hero-qr">
+                <img src="tartaletas.png " alt="QR para WhatsApp +50369834562" loading="lazy">
+                <small>Escanéame para hacer tu orden</small>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <h3>Galería de tartaletas</h3>
+            <div class="gallery-grid">
+                <!-- 10 imágenes pequeñas, responsive y lazy -->
+                <img src="TABLA NUTRICIONAL.png" alt="Tabla nutricional" loading="lazy">
+                <img src="TARTALETA1.jpeg" alt="Tartaleta 1" loading="lazy">
+                <img src="TARTALETA2.jpeg" alt="Tartaleta 2" loading="lazy">
+                <img src="TARTALETA3.jpeg" alt="tartaleta 3" loading="lazy">
+                <img src="TARTALETA4.jpeg" alt="Tartaleta de maracuyá" loading="lazy">
+                <img src="TARTALETA5.jpeg" alt="Tartaleta de crema y frutas" loading="lazy">
+                <img src="TARTALETA6.jpeg" alt="Tartaleta de fresa" loading="lazy">
+                <img src="TARTALETA 7.jpeg" alt="Tartaleta de arándanos" loading="lazy">
+                <img src="TARLETA8.jpeg" alt="Tartaleta napolitana" loading="lazy">
+                <img src="TARTELATA9.jpeg"alt ="Tartaleta gourmet" loading="lazy">
+            </div>
+        </section>
+
+        <section id="video" class="video-section">
+            <h3>Preparación en acción</h3>
+            <video controls preload="metadata" class="promo-video">
+                <source src="DANIEL.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+        </section>
+
+        <section id="instagram" class="social-section">
+            <h3>Síguenos en Instagram</h3>
+            <a class="ig-link" href="https://instagram.com/lifeandhealth_cth" target="_blank" rel="noopener noreferrer" aria-label="Visitar Instagram josh_ii4">
+                <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+                <span>@lifeandhealth_cth"</span>
+            </a>
+        </section>
+
+        <section id="ayuda" class="help-section">
+            <h3>Centro de ayuda</h3>
+            <details>
+                <summary>¿Cómo hago un pedido?</summary>
+                <p>Escríbenos por WhatsApp al <a href="https://wa.me/69834562" target="_blank" rel="noopener noreferrer">+503 69834562</a> con la fecha, cantidad y sabores.</p>
+            </details>
+            <details>
+                <summary>¿Hacen entregas a domicilio?</summary>
+                <p>No ordena tu pedido y enseña tu compra al personal</p>
+            </details>
+            <details>
+                <summary>¿Puedo personalizar una tartaleta?</summary>
+                <p>Si, puedes elegir con que quieres tu tartaleta</p>
+            </details>
+        </section>
+
+        <section id="comentarios" class="comments-section">
+            <h3>Tu opinión nos importa</h3>
+            <form id="commentForm" novalidate>
+                <div class="field">
+                    <label for="name">Nombre</label>
+                    <input id="name" name="name" type="text" placeholder="Tu nombre" required>
+                </div>
+                <div class="field">
+                    <label for="comment">Comentario</label>
+                    <textarea id="comment" name="comment" rows="4" placeholder="Escribe un comentario amable" required></textarea>
+                </div>
+                <button class="btn primary" type="submit">Publicar</button>
+                <p id="commentError" class="error" role="alert" aria-live="polite"></p>
+            </form>
+            <ul id="commentsList" class="comments-list" aria-live="polite"></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Tartaletas life and health Hecho con ❤️ en El Salvador.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
